@@ -65,3 +65,13 @@ Anggota:
 - Kata sandi: `petugas123`
 
 Akun ini hanya untuk demo. Fitur login belum aktif pada versi ini.
+
+
+## Aplikasi Online (Demo)
+
+Alamat: https://kelompok-3-rpl-srs-production.up.railway.app
+
+- Login dengan username `petugas1`. Kata sandi demo online diberikan terpisah kepada dosen, tidak ditulis di sini. Akun `petugas1` dengan kata sandi `petugas123` di bagian atas hanya berlaku untuk pemasangan di komputer lokal.
+- Semua data di situs ini fiktif. Jangan memasukkan data penumpang yang sebenarnya.
+- Situs dipasang di Railway dengan MySQL dan berjalan dalam masa percobaan, sehingga layanan dapat berhenti sewaktu-waktu. Kode dan berkas database tetap tersedia di repositori ini.
+- Pembukaan pertama setelah layanan lama tidak dipakai bisa memakan waktu beberapa detik.
